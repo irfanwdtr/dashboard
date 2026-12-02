@@ -24,7 +24,7 @@ Visualisasi mencakup indikator utama, analisis aktivitas akses, kondisi perangka
 
 ## ESS Basic Dashboard
 
-Dashboard ini merupakan proyek Power BI pertama yang saya buat, terdiri dari 3 tab untuk memantau aktivitas dan kondisi sistem Electronic Security System (ESS). Visualisasi mencakup total perangkat, kondisi perangkat, serta kondisi kelompok sistem seperti Pengawasan Video dan Kontrol Akses untuk memberikan gambaran mengenai status dan aktivitas sistem keamanan.
+Dashboard ini terdiri dari 3 tab untuk memantau aktivitas dan kondisi sistem Electronic Security System (ESS). Visualisasi mencakup total perangkat, kondisi perangkat, serta kondisi kelompok sistem seperti Pengawasan Video dan Kontrol Akses untuk memberikan gambaran mengenai status dan aktivitas sistem keamanan.
 
 ![ESS Basic Dashboard](ess_basic.png)
 
